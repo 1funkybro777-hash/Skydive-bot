@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Skydive</string>
+    <string name="accessibility_service_label">Skydive UI Control</string>
+    <string name="accessibility_service_description">Lets the Skydive agent tap, type, scroll, and read the on-screen UI so it can complete tasks you request. You can stop the agent at any time from the floating overlay.</string>
+    <string name="notification_channel_name">Skydive agent session</string>
+    <string name="notification_channel_desc">Shows when Skydive is watching the screen and controlling the device.</string>
+    <string name="notification_title">Skydive is running</string>
+    <string name="notification_text">Screen watching and agent control are active.</string>
+    <string name="notification_stop">Stop</string>
+</resources>
